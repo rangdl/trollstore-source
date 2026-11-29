@@ -109,6 +109,19 @@ def version_from_tag(tag: str, pattern: str | None) -> str:
     return match.group(1) if match else tag.lstrip("v")
 
 
+def version_sort_key(version: str) -> tuple:
+    """Sort key that orders versions numerically, not as strings.
+
+    A plain string compare puts ``0.1.9`` above ``0.1.11`` (``"9" > "1"``),
+    which matters for repos that ship several builds a day: every build on the
+    same date shares a date string, so the version is the tie-breaker and must
+    compare as numbers. Non-numeric parts (``20260827``, ``2609127``) still
+    compare correctly because runs of digits are taken as integers.
+    """
+    parts = re.findall(r"\d+|[^\d.]+", version)
+    return tuple((int(part), "") if part.isdigit() else (0, part) for part in parts)
+
+
 def release_notes(release: dict, limit: int = 4000) -> str:
     """Turn a release body into the per-version changelog clients show.
 
@@ -345,7 +358,8 @@ def load_apps(token: str | None) -> list[dict]:
                 fail(f"apps/{path.name}: needs either an \"auto\" block or a \"versions\" array")
 
         # Newest first: AltStore treats versions[0] as the current one.
-        versions.sort(key=lambda v: (v.get("date") or "", v.get("version") or ""), reverse=True)
+        versions.sort(key=lambda v: (v.get("date") or "", version_sort_key(v.get("version") or "")),
+                      reverse=True)
         for index, version in enumerate(versions):
             for key in ("version", "downloadURL", "size"):
                 if version.get(key) in (None, ""):
