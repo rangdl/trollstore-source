@@ -198,6 +198,14 @@
       "iconURL": "https://raw.githubusercontent.com/rangdl/trollstore-source/main/icons/io.github.rangdl.pomelo.png",
       "versions": [
         {
+          "version": "0.9.3",
+          "date": "2026-12-09",
+          "downloadURL": "https://github.com/rangdl/pomelo/releases/download/v0.9.3/pomelo-ios-unsigned.ipa",
+          "size": 17146700,
+          "minOSVersion": "15.0",
+          "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n修复\n\n· fix(proxy): 放弃断点续传，存在旧残片时直接从头覆盖\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.9.2...v0.9.3"
+        },
+        {
           "version": "0.9.2",
           "date": "2026-12-09",
           "downloadURL": "https://github.com/rangdl/pomelo/releases/download/v0.9.2/pomelo-ios-unsigned.ipa",
@@ -212,14 +220,6 @@
           "size": 17147613,
           "minOSVersion": "15.0",
           "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n修复\n\n· fix(playback): 单曲循环重播不再被上一轮的失败探测误判为卡住\n· fix(proxy): 未写完的残片不再被当完整缓存归档\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.9.0...v0.9.1"
-        },
-        {
-          "version": "0.9.0",
-          "date": "2026-12-08",
-          "downloadURL": "https://github.com/rangdl/pomelo/releases/download/v0.9.0/pomelo-ios-unsigned.ipa",
-          "size": 17147486,
-          "minOSVersion": "15.0",
-          "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n新功能\n\n· feat(ui): 桌面端支持鼠标拖动滚动，底部留白区分桌面与移动端\n\n修复\n\n· fix(backup): 插件记录与播放快照改走 SQLite，修复备份丢失凭证\n· fix(playback): 修复 Windows 热重启时 media_kit 进程崩溃问题\n\n其它\n\n· docs: 补记录「运行时与备份各读一份数据」的坑\n· chore(ci): Release 正文按 tag 区间汇总提交列表\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.8.2...v0.9.0"
         }
       ]
     }
