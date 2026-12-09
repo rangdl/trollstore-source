@@ -198,6 +198,14 @@
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/rangdl/trollstore-source/main/icons/io.github.rangdl.pomelo.png",
       "versions": [
         {
+          "version": "0.9.6",
+          "date": "2026-12-09",
+          "downloadURL": "https://gh-proxy.com/https://github.com/rangdl/pomelo/releases/download/v0.9.6/pomelo-ios-unsigned.ipa",
+          "size": 17144255,
+          "minOSVersion": "15.0",
+          "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n修复\n\n· fix(playback): 移除 mpv error 流探测定时器，不再猜测播放失败\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.9.5...v0.9.6"
+        },
+        {
           "version": "0.9.5",
           "date": "2026-12-09",
           "downloadURL": "https://gh-proxy.com/https://github.com/rangdl/pomelo/releases/download/v0.9.5/pomelo-ios-unsigned.ipa",
@@ -212,14 +220,6 @@
           "size": 17146166,
           "minOSVersion": "15.0",
           "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n修复\n\n· fix(proxy): 下载临时文件改为单一 .part，避免并发删除导致归档失败\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.9.3...v0.9.4"
-        },
-        {
-          "version": "0.9.3",
-          "date": "2026-12-09",
-          "downloadURL": "https://gh-proxy.com/https://github.com/rangdl/pomelo/releases/download/v0.9.3/pomelo-ios-unsigned.ipa",
-          "size": 17146700,
-          "minOSVersion": "15.0",
-          "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n修复\n\n· fix(proxy): 放弃断点续传，存在旧残片时直接从头覆盖\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.9.2...v0.9.3"
         }
       ]
     }
