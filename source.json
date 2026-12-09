@@ -198,6 +198,14 @@
       "iconURL": "https://raw.githubusercontent.com/rangdl/trollstore-source/main/icons/io.github.rangdl.pomelo.png",
       "versions": [
         {
+          "version": "0.9.2",
+          "date": "2026-12-09",
+          "downloadURL": "https://github.com/rangdl/pomelo/releases/download/v0.9.2/pomelo-ios-unsigned.ipa",
+          "size": 17148331,
+          "minOSVersion": "15.0",
+          "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n修复\n\n· fix(proxy): ID3 套壳时 seek 跳过标签再判音频类型\n· fix(playback): 缓存音频类型落盘并嗅探，修复 FLAC 被当 MP3 解码失败\n\n其它\n\n· refactor(proxy): 去掉 MIME 边车，本地命中时直接嗅探缓存文件\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.9.1...v0.9.2"
+        },
+        {
           "version": "0.9.1",
           "date": "2026-12-08",
           "downloadURL": "https://github.com/rangdl/pomelo/releases/download/v0.9.1/pomelo-ios-unsigned.ipa",
@@ -212,14 +220,6 @@
           "size": 17147486,
           "minOSVersion": "15.0",
           "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n新功能\n\n· feat(ui): 桌面端支持鼠标拖动滚动，底部留白区分桌面与移动端\n\n修复\n\n· fix(backup): 插件记录与播放快照改走 SQLite，修复备份丢失凭证\n· fix(playback): 修复 Windows 热重启时 media_kit 进程崩溃问题\n\n其它\n\n· docs: 补记录「运行时与备份各读一份数据」的坑\n· chore(ci): Release 正文按 tag 区间汇总提交列表\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.8.2...v0.9.0"
-        },
-        {
-          "version": "0.8.2",
-          "date": "2026-12-08",
-          "downloadURL": "https://github.com/rangdl/pomelo/releases/download/v0.8.2/pomelo-ios-unsigned.ipa",
-          "size": 17139671,
-          "minOSVersion": "15.0",
-          "localizedDescription": "多平台构建产物：\n· Android：debug 签名 APK（可直接安装）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.8.1...v0.8.2"
         }
       ]
     }
