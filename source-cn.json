@@ -198,6 +198,14 @@
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/rangdl/trollstore-source/main/icons/io.github.rangdl.pomelo.png",
       "versions": [
         {
+          "version": "0.12.1",
+          "date": "2026-12-11",
+          "downloadURL": "https://gh-proxy.com/https://github.com/rangdl/pomelo/releases/download/v0.12.1/pomelo-ios-unsigned.ipa",
+          "size": 17650281,
+          "minOSVersion": "15.0",
+          "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· `pomelo-android-arm64-v8a.apk` —— 绝大多数设备选这个（64 位 ARM）\n· `pomelo-android-armeabi-v7a.apk` —— 老设备 / 部分电视盒子（32 位 ARM）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n新功能\n\n· feat(lyric): 逐字歌词改为扫光渐变（对齐 md3Music）\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.12.0...v0.12.1"
+        },
+        {
           "version": "0.12.0",
           "date": "2026-12-11",
           "downloadURL": "https://gh-proxy.com/https://github.com/rangdl/pomelo/releases/download/v0.12.0/pomelo-ios-unsigned.ipa",
@@ -212,14 +220,6 @@
           "size": 17240895,
           "minOSVersion": "15.0",
           "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· `pomelo-android-arm64-v8a.apk` —— 绝大多数设备选这个（64 位 ARM）\n· `pomelo-android-armeabi-v7a.apk` —— 老设备 / 部分电视盒子（32 位 ARM）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n修复\n\n· fix(windows): 补上 AUMID 所需的头与 shell32 链接\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.11.1...v0.11.2"
-        },
-        {
-          "version": "0.10.0",
-          "date": "2026-12-09",
-          "downloadURL": "https://gh-proxy.com/https://github.com/rangdl/pomelo/releases/download/v0.10.0/pomelo-ios-unsigned.ipa",
-          "size": 17156117,
-          "minOSVersion": "15.0",
-          "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n新功能\n\n· feat(playback): 重排桌面端播放页控制行，新增音量/倍速锚定浮层\n· feat(playback): 播放提示全部下沉到本地代理，播放按钮改用真实缓冲状态\n\n修复\n\n· fix(playback): 修复音量/倍速浮层点不动，播放模式改为悬停显示\n· fix(playback): 浮层改挂页面 Stack 修 debugNeedsLayout，并按截图收拢桌面布局\n· fix(playback): 播放页下滑关闭支持向上拖回原位\n\n其它\n\n· refactor(playback): 连续取链失败计数从播放器下沉到本地代理\n· docs(pitfalls): 记录 mpv error 流推断播放失败的教训\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.9.6...v0.10.0"
         }
       ]
     }
