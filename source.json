@@ -198,6 +198,14 @@
       "iconURL": "https://raw.githubusercontent.com/rangdl/trollstore-source/main/icons/io.github.rangdl.pomelo.png",
       "versions": [
         {
+          "version": "0.11.2",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/rangdl/pomelo/releases/download/v0.11.2/pomelo-ios-unsigned.ipa",
+          "size": 17240895,
+          "minOSVersion": "15.0",
+          "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· `pomelo-android-arm64-v8a.apk` —— 绝大多数设备选这个（64 位 ARM）\n· `pomelo-android-armeabi-v7a.apk` —— 老设备 / 部分电视盒子（32 位 ARM）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n修复\n\n· fix(windows): 补上 AUMID 所需的头与 shell32 链接\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.11.1...v0.11.2"
+        },
+        {
           "version": "0.10.0",
           "date": "2026-12-09",
           "downloadURL": "https://github.com/rangdl/pomelo/releases/download/v0.10.0/pomelo-ios-unsigned.ipa",
@@ -212,14 +220,6 @@
           "size": 17144255,
           "minOSVersion": "15.0",
           "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n修复\n\n· fix(playback): 移除 mpv error 流探测定时器，不再猜测播放失败\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.9.5...v0.9.6"
-        },
-        {
-          "version": "0.9.5",
-          "date": "2026-12-09",
-          "downloadURL": "https://github.com/rangdl/pomelo/releases/download/v0.9.5/pomelo-ios-unsigned.ipa",
-          "size": 17147953,
-          "minOSVersion": "15.0",
-          "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n修复\n\n· fix(playback): 错误探测改用双样本判定，修复单曲循环第二遍误判卡死\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.9.4...v0.9.5"
         }
       ]
     }
