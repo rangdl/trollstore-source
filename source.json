@@ -198,6 +198,14 @@
       "iconURL": "https://raw.githubusercontent.com/rangdl/trollstore-source/main/icons/io.github.rangdl.pomelo.png",
       "versions": [
         {
+          "version": "0.12.2",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/rangdl/pomelo/releases/download/v0.12.2/pomelo-ios-unsigned.ipa",
+          "size": 17651657,
+          "minOSVersion": "15.0",
+          "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· `pomelo-android-arm64-v8a.apk` —— 绝大多数设备选这个（64 位 ARM）\n· `pomelo-android-armeabi-v7a.apk` —— 老设备 / 部分电视盒子（32 位 ARM）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n新功能\n\n· feat(lyric): 宿主自行识别逐字格式，插件不再转格式\n\n修复\n\n· fix(playback): 关闭 media_kit 异步命令，修复后台恢复后一直加载\n· fix(lyric): 解析逐字标签自带的真实时长\n\n其它\n\n· test(lyric): 删除老宿主兼容的字段优先级测试\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.12.1...v0.12.2"
+        },
+        {
           "version": "0.12.1",
           "date": "2026-12-11",
           "downloadURL": "https://github.com/rangdl/pomelo/releases/download/v0.12.1/pomelo-ios-unsigned.ipa",
@@ -212,14 +220,6 @@
           "size": 17641021,
           "minOSVersion": "15.0",
           "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· `pomelo-android-arm64-v8a.apk` —— 绝大多数设备选这个（64 位 ARM）\n· `pomelo-android-armeabi-v7a.apk` —— 老设备 / 部分电视盒子（32 位 ARM）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n新功能\n\n· feat(backup): 备份改为分类 zip，恢复支持独立范围且全量替换曲库\n· feat(lyric): 选择歌词弹窗（手动搜索 / 多版本 / 插件切换）\n· feat(lyric): 歌词显示模式切换与来源切换\n· feat(lyric): 接受插件返回的 romanization 音译字段\n· feat(plugins): PM 的 ctx 暴露 zlib 与字节编解码\n· feat(lyric): 歌词解析结果写入运行日志\n· feat(playback): 响度归一；feat(windows): 托盘与任务栏进度\n\n修复\n\n· fix(playback): 修复音量面板悬停静音按钮触发断言的问题\n\n其它\n\n· refactor(player_shortcuts): 修复快捷键导航上下文问题\n· chore(windows): 添加 flutter_engine.h 头文件引用\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.11.2...v0.12.0"
-        },
-        {
-          "version": "0.11.2",
-          "date": "2026-12-11",
-          "downloadURL": "https://github.com/rangdl/pomelo/releases/download/v0.11.2/pomelo-ios-unsigned.ipa",
-          "size": 17240895,
-          "minOSVersion": "15.0",
-          "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· `pomelo-android-arm64-v8a.apk` —— 绝大多数设备选这个（64 位 ARM）\n· `pomelo-android-armeabi-v7a.apk` —— 老设备 / 部分电视盒子（32 位 ARM）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n修复\n\n· fix(windows): 补上 AUMID 所需的头与 shell32 链接\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.11.1...v0.11.2"
         }
       ]
     }
