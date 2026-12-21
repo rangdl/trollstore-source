@@ -198,6 +198,14 @@
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/rangdl/trollstore-source/main/icons/io.github.rangdl.pomelo.png",
       "versions": [
         {
+          "version": "0.16.0",
+          "date": "2026-12-21",
+          "downloadURL": "https://gh-proxy.com/https://github.com/rangdl/pomelo/releases/download/v0.16.0/pomelo-ios-unsigned.ipa",
+          "size": 19216802,
+          "minOSVersion": "15.0",
+          "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· `pomelo-android-arm64-v8a.apk` —— 绝大多数设备选这个（64 位 ARM）\n· `pomelo-android-armeabi-v7a.apk` —— 老设备 / 部分电视盒子（32 位 ARM）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n新功能\n\n· feat(playback): 重构播放流程并实现 DLNA 投送\n· feat(library): 重构本地库数据模型并接入文件源层\n\n修复\n\n· fix(ui): 导航胶囊去掉 InkWell 按压高亮\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.15.0...v0.16.0"
+        },
+        {
           "version": "0.15.0",
           "date": "2026-12-17",
           "downloadURL": "https://gh-proxy.com/https://github.com/rangdl/pomelo/releases/download/v0.15.0/pomelo-ios-unsigned.ipa",
@@ -212,14 +220,6 @@
           "size": 17741891,
           "minOSVersion": "15.0",
           "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· `pomelo-android-arm64-v8a.apk` —— 绝大多数设备选这个（64 位 ARM）\n· `pomelo-android-armeabi-v7a.apk` —— 老设备 / 部分电视盒子（32 位 ARM）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n修复\n\n· fix(build): 修复 audiotags 旧 FRB 头文件导致的 iOS 链接失败\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.14.1...v0.14.2"
-        },
-        {
-          "version": "0.13.0",
-          "date": "2026-12-14",
-          "downloadURL": "https://gh-proxy.com/https://github.com/rangdl/pomelo/releases/download/v0.13.0/pomelo-ios-unsigned.ipa",
-          "size": 17653275,
-          "minOSVersion": "15.0",
-          "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· `pomelo-android-arm64-v8a.apk` —— 绝大多数设备选这个（64 位 ARM）\n· `pomelo-android-armeabi-v7a.apk` —— 老设备 / 部分电视盒子（32 位 ARM）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n新功能\n\n· feat(ui): 提示浮层改用 toastification，四个级别并改右上角自适应宽度\n\n修复\n\n· fix(backup): 回滚精确到失败的 section，不再连带撤销成功项\n· fix(playback): 切歌后丢弃在途的旧曲位置，游标不再记错进度\n· fix(plugins): MusicFree 调用路径也回传错误码\n· fix(plugins): AUTH 续期改为单飞 Future，并发请求不再各自失败\n· fix(backup): 恢复插件列表放进事务，中途失败不再留下半套\n· fix(plugins): JS 求值结果只解一层，避免合法 JSON 字符串被吞成 Map\n· fix(library): 内存索引命中时同样落库，补全字段不再丢失\n· fix(storage): 主文件已损坏时不再用坏内容覆盖 .bak\n· fix(playback): 用独立标志区分系统打断暂停与用户暂停\n· fix(search): 摘掉歌词标签页，它只会渲染出空列表\n· fix(playback): 重试成功路径补清连续失败计数\n· fix(playback): 代理请求带上 cacheKey，链接过期回调不再丢失\n· fix(plugins): XHR 超时回灌 \"timeout\"，让插件的 ontimeout 真正触发\n· fix(plugins): search 接受裸数组与 musicList 两种返回形态\n· fix(library): 迁移器补写 track_search_keys，迁入曲目能参与模糊匹配\n\n其它\n\n· docs(playback): 把播放流程的固定形态写进文档，并加测试守住\n· refactor(playback): 取链回归代理层，播放流程不再等待与确认\n· chore: 清掉三条静态检查告警与一处死代码\n· refactor(library): 删除 sourceKey 的 shared/private 命名空间区分\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.12.2...v0.13.0"
         }
       ]
     }
