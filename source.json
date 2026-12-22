@@ -198,6 +198,14 @@
       "iconURL": "https://raw.githubusercontent.com/rangdl/trollstore-source/main/icons/io.github.rangdl.pomelo.png",
       "versions": [
         {
+          "version": "0.16.1",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/rangdl/pomelo/releases/download/v0.16.1/pomelo-ios-unsigned.ipa",
+          "size": 19235142,
+          "minOSVersion": "15.0",
+          "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· `pomelo-android-arm64-v8a.apk` —— 绝大多数设备选这个（64 位 ARM）\n· `pomelo-android-armeabi-v7a.apk` —— 老设备 / 部分电视盒子（32 位 ARM）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n新功能\n\n· feat(responsive): 收敛响应式约束、弹层与动效令牌\n\n修复\n\n· fix(playback): 统一代理入口为自描述地址并修复后台复播与封面恢复\n· fix(quickjs): 修复Windows下JS栈溢出崩溃问题\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.16.0...v0.16.1"
+        },
+        {
           "version": "0.16.0",
           "date": "2026-12-21",
           "downloadURL": "https://github.com/rangdl/pomelo/releases/download/v0.16.0/pomelo-ios-unsigned.ipa",
@@ -212,14 +220,6 @@
           "size": 17767326,
           "minOSVersion": "15.0",
           "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· `pomelo-android-arm64-v8a.apk` —— 绝大多数设备选这个（64 位 ARM）\n· `pomelo-android-armeabi-v7a.apk` —— 老设备 / 部分电视盒子（32 位 ARM）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n新功能\n\n· feat(ui): 按响应式规范统一页面交互与布局\n· feat(responsive): 接入响应式框架层并补齐桌面交互与视觉令牌\n\n其它\n\n· test: 补齐响应式与桌面交互测试及架构守卫\n· docs: 写入响应式 UI 规范 v3.1 并更新架构与设计文档\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.14.2...v0.15.0"
-        },
-        {
-          "version": "0.14.2",
-          "date": "2026-12-16",
-          "downloadURL": "https://github.com/rangdl/pomelo/releases/download/v0.14.2/pomelo-ios-unsigned.ipa",
-          "size": 17741891,
-          "minOSVersion": "15.0",
-          "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· `pomelo-android-arm64-v8a.apk` —— 绝大多数设备选这个（64 位 ARM）\n· `pomelo-android-armeabi-v7a.apk` —— 老设备 / 部分电视盒子（32 位 ARM）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n修复\n\n· fix(build): 修复 audiotags 旧 FRB 头文件导致的 iOS 链接失败\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.14.1...v0.14.2"
         }
       ]
     }
