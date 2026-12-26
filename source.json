@@ -157,6 +157,14 @@
       "iconURL": "https://raw.githubusercontent.com/rangdl/trollstore-source/main/icons/com.tingreader.client.png",
       "versions": [
         {
+          "version": "1.4.9",
+          "date": "2026-12-26",
+          "downloadURL": "https://github.com/dqsq2e2/ting-reader-flutter/releases/download/v1.4.9/TingReader-ios-self-sign.ipa",
+          "size": 14912169,
+          "minOSVersion": "15.0",
+          "localizedDescription": "新功能\n· 备份与恢复：管理员可在「我的 → 备份与恢复」中一键导出服务端数据库备份（`.sqlite`），或上传历史备份文件执行恢复并取消待生效的恢复任务；兼容 Ting Reader 2.1.0+ 服务端，恢复将在服务端重启后自动生效。\n\n修复与优化\n· 飞牛统一网关目录授权免重复登录：唤起飞牛官方目录授权 / 重新授权页时自动复用客户端当前的飞牛统一网关登录态（兼容飞牛新旧版本 Cookie 与密钥机制及访问码校验），无需再次输入飞牛账号密码；老版本升级后的已保存会话也会自动静默补齐凭据。\n· Windows 桌面端稳定性优化：优化隐藏标签页的语义树隔离，减少在 Windows 上使用内嵌 WebView 授权后切换页面触发的引擎无障碍日志刷屏与开销。"
+        },
+        {
           "version": "1.4.8",
           "date": "2026-12-26",
           "downloadURL": "https://github.com/dqsq2e2/ting-reader-flutter/releases/download/v1.4.8/TingReader-ios-self-sign.ipa",
@@ -171,14 +179,6 @@
           "size": 14851428,
           "minOSVersion": "15.0",
           "localizedDescription": "新功能\n· DLNA 投放：连接 Ting Reader 2.0.9 或更高版本后，可在播放器中将有声书投放到服务端所在局域网的 DLNA 设备。\n\n修复与优化\n· 在线书源播放：支持播放可直连的音频地址，连接失败时自动回退到服务端转发。改善切换章节和恢复播放。\n· Android 后台播放：修复后台暂停后无法通过系统媒体控件继续播放的问题，并在暂停时释放唤醒锁。"
-        },
-        {
-          "version": "1.4.6",
-          "date": "2026-12-03",
-          "downloadURL": "https://github.com/dqsq2e2/ting-reader-flutter/releases/download/v1.4.6/TingReader-ios-self-sign.ipa",
-          "size": 14818285,
-          "minOSVersion": "15.0",
-          "localizedDescription": "新功能\n· Windows 系统媒体控制：系统媒体面板显示书名、章节、封面和播放状态，支持播放、暂停及上一集、下一集切换。\n· Windows 托盘：可设置关闭窗口时最小化到托盘、最小化窗口或退出应用，支持从托盘恢复窗口。\n\n修复与优化\n· Windows 耳机播放：修复蓝牙耳机断开后进度继续但没有声音的问题；断开时自动暂停，耳机重连后恢复播放，手动暂停后不会意外续播。\n· Windows 媒体封面：修复切换章节时系统媒体面板可能残留上一章封面的问题。\n· 个性化设置：修复启动或登录后部分设置未正确加载的问题。\n· 首次登录安全：使用默认管理员账号登录后，必须修改初始密码才能继续使用客户端。"
         }
       ]
     },
