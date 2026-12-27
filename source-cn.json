@@ -198,6 +198,14 @@
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/rangdl/trollstore-source/main/icons/io.github.rangdl.pomelo.png",
       "versions": [
         {
+          "version": "0.17.0",
+          "date": "2026-12-27",
+          "downloadURL": "https://gh-proxy.com/https://github.com/rangdl/pomelo/releases/download/v0.17.0/pomelo-ios-unsigned.ipa",
+          "size": 19344404,
+          "minOSVersion": "15.0",
+          "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· `pomelo-android-arm64-v8a.apk` —— 绝大多数设备选这个（64 位 ARM）\n· `pomelo-android-armeabi-v7a.apk` —— 老设备 / 部分电视盒子（32 位 ARM）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n新功能\n\n· feat(search): 实现跨音源聚合搜索与多来源切换\n· feat(library): 实现本地音乐库浏览、搜索、排序与扫描/归档结果页\n· feat(playback): 实现分享、播放页全屏与响度归一滤镜探测\n· feat(library): 实现条目收藏与智能歌单\n· feat(library): 实现按曲歌词偏移、长按复制歌词与曲目评分\n· feat(lyrics): 实现 Windows 独立桌面歌词窗口\n· feat(download): 实现离线下载队列与已下载管理\n· feat(backup): 支持本地文件导出与恢复备份\n· feat: 实现本地库浏览、跨音源聚合搜索与应用内检查更新\n· feat(library): 实现用户歌单列表/详情页与加入歌单、存为歌单入口\n· feat(quickjs): 迁移 QuickJS 到原生大栈线程引擎宿主\n\n修复\n\n· fix(windows): 修复桌面歌词与引擎线程的 MSVC 编译错误\n· fix(playback): 修复终审审查问题（响度归一/探测互斥、搜索释放与下载归档）\n· fix(plugins): 弹层高度上限收敛到框架 maxHeightFactor 并移除 HeightCap\n· fix(plugins): 评论与导入结果弹层改用高度上限语义\n· fix(ui): 统一弹层高度与数值步进器，修复播放加载态与 DLNA 发现\n\n其它\n\n· chore: 统一四个文件的 dart format 格式\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.16.1...v0.17.0"
+        },
+        {
           "version": "0.16.1",
           "date": "2026-12-22",
           "downloadURL": "https://gh-proxy.com/https://github.com/rangdl/pomelo/releases/download/v0.16.1/pomelo-ios-unsigned.ipa",
@@ -212,14 +220,6 @@
           "size": 19216802,
           "minOSVersion": "15.0",
           "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· `pomelo-android-arm64-v8a.apk` —— 绝大多数设备选这个（64 位 ARM）\n· `pomelo-android-armeabi-v7a.apk` —— 老设备 / 部分电视盒子（32 位 ARM）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n新功能\n\n· feat(playback): 重构播放流程并实现 DLNA 投送\n· feat(library): 重构本地库数据模型并接入文件源层\n\n修复\n\n· fix(ui): 导航胶囊去掉 InkWell 按压高亮\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.15.0...v0.16.0"
-        },
-        {
-          "version": "0.15.0",
-          "date": "2026-12-17",
-          "downloadURL": "https://gh-proxy.com/https://github.com/rangdl/pomelo/releases/download/v0.15.0/pomelo-ios-unsigned.ipa",
-          "size": 17767326,
-          "minOSVersion": "15.0",
-          "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· `pomelo-android-arm64-v8a.apk` —— 绝大多数设备选这个（64 位 ARM）\n· `pomelo-android-armeabi-v7a.apk` —— 老设备 / 部分电视盒子（32 位 ARM）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n新功能\n\n· feat(ui): 按响应式规范统一页面交互与布局\n· feat(responsive): 接入响应式框架层并补齐桌面交互与视觉令牌\n\n其它\n\n· test: 补齐响应式与桌面交互测试及架构守卫\n· docs: 写入响应式 UI 规范 v3.1 并更新架构与设计文档\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.14.2...v0.15.0"
         }
       ]
     }
