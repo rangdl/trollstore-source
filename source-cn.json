@@ -198,6 +198,14 @@
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/rangdl/trollstore-source/main/icons/io.github.rangdl.pomelo.png",
       "versions": [
         {
+          "version": "0.17.1",
+          "date": "2026-12-29",
+          "downloadURL": "https://gh-proxy.com/https://github.com/rangdl/pomelo/releases/download/v0.17.1/pomelo-ios-unsigned.ipa",
+          "size": 19351055,
+          "minOSVersion": "15.0",
+          "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· `pomelo-android-arm64-v8a.apk` —— 绝大多数设备选这个（64 位 ARM）\n· `pomelo-android-armeabi-v7a.apk` —— 老设备 / 部分电视盒子（32 位 ARM）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n新功能\n\n· feat(macos): 添加 macOS 构建目标\n\n修复\n\n· fix: 修复歌词配色、开关颜色与主题色偏暗\n· fix(playback): 修复 DLNA 投送无法暂停与逐字歌词扫光卡顿\n· fix(playback): 代理取链失败接入统一失败分类\n· fix(playback): 取链重试跳过不可兜底错误并保留原始类型\n· fix(playback): 串行化听歌统计写入并隔离会话记录\n· fix(plugins): 复用共享歌词服务并限制正向缓存\n\n其它\n\n· chore: 添加多个MCP服务器定义和工具模式文件\n· docs(compat): 同步 MusicFree 与 LX 兼容文档\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.17.0...v0.17.1"
+        },
+        {
           "version": "0.17.0",
           "date": "2026-12-27",
           "downloadURL": "https://gh-proxy.com/https://github.com/rangdl/pomelo/releases/download/v0.17.0/pomelo-ios-unsigned.ipa",
@@ -212,14 +220,6 @@
           "size": 19235142,
           "minOSVersion": "15.0",
           "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· `pomelo-android-arm64-v8a.apk` —— 绝大多数设备选这个（64 位 ARM）\n· `pomelo-android-armeabi-v7a.apk` —— 老设备 / 部分电视盒子（32 位 ARM）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n新功能\n\n· feat(responsive): 收敛响应式约束、弹层与动效令牌\n\n修复\n\n· fix(playback): 统一代理入口为自描述地址并修复后台复播与封面恢复\n· fix(quickjs): 修复Windows下JS栈溢出崩溃问题\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.16.0...v0.16.1"
-        },
-        {
-          "version": "0.16.0",
-          "date": "2026-12-21",
-          "downloadURL": "https://gh-proxy.com/https://github.com/rangdl/pomelo/releases/download/v0.16.0/pomelo-ios-unsigned.ipa",
-          "size": 19216802,
-          "minOSVersion": "15.0",
-          "localizedDescription": "多平台构建产物：\n\n· Android：debug 签名 APK（可直接安装）\n· `pomelo-android-arm64-v8a.apk` —— 绝大多数设备选这个（64 位 ARM）\n· `pomelo-android-armeabi-v7a.apk` —— 老设备 / 部分电视盒子（32 位 ARM）\n· iOS：未签名 IPA（需自行签名后安装）\n· Windows：release 目录压缩包\n\n本次改动\n\n新功能\n\n· feat(playback): 重构播放流程并实现 DLNA 投送\n· feat(library): 重构本地库数据模型并接入文件源层\n\n修复\n\n· fix(ui): 导航胶囊去掉 InkWell 按压高亮\n\nFull Changelog: https://github.com/rangdl/pomelo/compare/v0.15.0...v0.16.0"
         }
       ]
     }
